@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090a0f">
-  <meta name="description" content="RushDev Studios, İstanbul merkezli bağımsız oyun stüdyosu. Coco Place ve yeni oyun dünyalarımızı keşfet; fragmanları izle.">
+  <meta name="theme-color" content="#07070a">
+  <meta name="description" content="RushDev Studios, İstanbul merkezli bağımsız oyun stüdyosu. 3D modelleme, animasyon, oyun programlama ve oyun tasarımı. Sleep Tapes şimdi itch.io'da; yeni co-op multiplayer oyunumuz yolda.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.rushdevstudios.com/">
   <title>RushDev Studios | Bağımsız Oyun Stüdyosu</title>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="RushDev Studios">
   <meta property="og:title" content="RushDev Studios | Bağımsız Oyun Stüdyosu">
-  <meta property="og:description" content="İstanbul merkezli bağımsız oyun stüdyosu. Coco Place dünyasını ve fragmanlarını keşfet.">
+  <meta property="og:description" content="Sleep Tapes şimdi itch.io'da. Yeni co-op multiplayer oyunumuz yolda.">
   <meta property="og:url" content="https://www.rushdevstudios.com/">
-  <meta property="og:image" content="https://www.rushdevstudios.com/assets/img/hero.jpg">
-  <meta property="og:image:alt" content="Coco Place oyunundan karanlık atmosferik bir sahne">
+  <meta property="og:image" content="https://www.rushdevstudios.com/assets/img/sleep-tapes.png">
+  <meta property="og:image:alt" content="Sleep Tapes oyununun kapak görseli">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="RushDev Studios | Bağımsız Oyun Stüdyosu">
-  <meta name="twitter:description" content="İstanbul merkezli bağımsız oyun stüdyosu. Coco Place dünyasını ve fragmanlarını keşfet.">
-  <meta name="twitter:image" content="https://www.rushdevstudios.com/assets/img/hero.jpg">
+  <meta name="twitter:description" content="Sleep Tapes şimdi itch.io'da. Yeni co-op multiplayer oyunumuz yolda.">
+  <meta name="twitter:image" content="https://www.rushdevstudios.com/assets/img/sleep-tapes.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -30,7 +30,7 @@
         "alternateName": "RushDev",
         "url": "https://www.rushdevstudios.com/",
         "logo": "https://www.rushdevstudios.com/assets/img/logo.png",
-        "description": "İstanbul merkezli bağımsız oyun stüdyosu. Coco Place ve özgün oyun dünyaları geliştirir.",
+        "description": "İstanbul merkezli bağımsız oyun stüdyosu. 3D modelleme, animasyon, oyun programlama ve oyun tasarımı.",
         "sameAs": [
           "https://x.com/RushDevStudios",
           "https://www.instagram.com/rushdevstudios/",
@@ -46,6 +46,14 @@
         "alternateName": "RushDev",
         "url": "https://www.rushdevstudios.com/",
         "publisher": { "@id": "https://www.rushdevstudios.com/#organization" }
+      },
+      {
+        "@type": "VideoGame",
+        "name": "Sleep Tapes",
+        "url": "https://rushdevstudios.itch.io/sleep-tapes",
+        "image": "https://www.rushdevstudios.com/assets/img/sleep-tapes.png",
+        "genre": "Horror",
+        "author": { "@id": "https://www.rushdevstudios.com/#organization" }
       }
     ]
   }
@@ -53,151 +61,244 @@
   <link rel="icon" href="/assets/img/favicon.png" type="image/png" sizes="512x512">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <header class="site-header" id="site-header">
-    <div class="header-shell">
+  <header class="site-header">
+    <div class="header-inner">
       <a class="brand" href="#top" aria-label="RushDev Studios ana sayfa">
-        <img src="assets/img/logo.png" alt="" width="34" height="34">
-        <span>RUSHDEV<span class="brand-dot">.</span></span>
+        <img src="assets/img/logo.png" alt="" width="28" height="28">
+        <span>RushDev</span>
       </a>
-      <nav class="site-nav" id="site-nav" aria-label="Ana menü">
-        <a href="#games" data-tr="Oyunlar" data-en="Games">Oyunlar</a>
-        <a href="#trailers" data-tr="Fragmanlar" data-en="Trailers">Fragmanlar</a>
+      <nav class="site-nav" aria-label="Ana menü">
         <a href="#studio" data-tr="Stüdyo" data-en="Studio">Stüdyo</a>
-        <a href="#updates" data-tr="Kanallar" data-en="Channels">Kanallar</a>
+        <a href="#services" data-tr="Hizmetler" data-en="Services">Hizmetler</a>
+        <a href="#games" data-tr="Oyunlar" data-en="Games">Oyunlar</a>
+        <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
       </nav>
-      <div class="header-actions">
-        <div class="language-switch" role="group" aria-label="Dil seçimi">
-          <button type="button" data-language="tr" aria-pressed="true">TR</button>
-          <button type="button" data-language="en" aria-pressed="false">EN</button>
-        </div>
-        <a class="header-contact" href="#contact"><span data-tr="İletişim" data-en="Contact">İletişim</span><span aria-hidden="true">↗</span></a>
-        <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+      <div class="language-switch" role="group" aria-label="Dil seçimi">
+        <button type="button" data-language="tr" aria-pressed="true">TR</button>
+        <button type="button" data-language="en" aria-pressed="false">EN</button>
       </div>
     </div>
   </header>
-  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
-    <nav aria-label="Mobil menü">
-      <a href="#games"><span data-tr="Oyunlar" data-en="Games">Oyunlar</span><b>01</b></a>
-      <a href="#trailers"><span data-tr="Fragmanlar" data-en="Trailers">Fragmanlar</span><b>02</b></a>
-      <a href="#studio"><span data-tr="Stüdyo" data-en="Studio">Stüdyo</span><b>03</b></a>
-      <a href="#updates"><span data-tr="Kanallar" data-en="Channels">Kanallar</span><b>04</b></a>
-      <a href="#contact"><span data-tr="İletişim" data-en="Contact">İletişim</span><b>05</b></a>
-    </nav>
-    <a class="mobile-discord" href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer">Discord ↗</a>
-  </div>
 
-  <main>
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-backdrop" aria-hidden="true">
-        <img class="hero-poster" src="assets/img/hero.jpg" alt="">
-        <iframe class="hero-video" src="https://www.youtube-nocookie.com/embed/1EEIcyKICyY?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=1EEIcyKICyY&amp;controls=0&amp;modestbranding=1&amp;playsinline=1&amp;rel=0&amp;disablekb=1" title="Coco Place ikinci fragman arka plan videosu" allow="autoplay; encrypted-media" tabindex="-1" loading="eager"></iframe>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="glow glow-a"></div>
+        <div class="glow glow-b"></div>
       </div>
-      <div class="hero-overlay" aria-hidden="true"></div>
-      <div class="hero-inner">
-        <div class="hero-center"><img class="hero-logo" src="assets/img/logo.png" alt="RushDev Studios" width="240" height="240" fetchpriority="high"><h1 id="hero-title" class="visually-hidden">RushDev Studios</h1></div>
-        <div class="hero-bottom">
-          <div class="hero-project"><p class="hero-kicker" data-tr="YENİ FRAGMAN YAYINDA" data-en="NEW TRAILER OUT NOW">YENİ FRAGMAN YAYINDA</p><p class="hero-game-title">COCO PLACE</p></div>
-          <div class="hero-actions">
-            <a class="button button-primary magnetic" href="https://www.youtube.com/watch?v=1EEIcyKICyY" target="_blank" rel="noreferrer"><span data-tr="Fragmanı izle" data-en="Watch trailer">Fragmanı izle</span><span aria-hidden="true">↗</span></a>
-            <a class="button button-quiet" href="#games"><span data-tr="Oyunlarımız" data-en="Our games">Oyunlarımız</span><span aria-hidden="true">↓</span></a>
+      <div class="wrap hero-inner">
+        <a class="pill reveal" href="https://rushdevstudios.itch.io/sleep-tapes" target="_blank" rel="noreferrer">
+          <span class="pill-dot"></span>
+          <span data-tr="Sleep Tapes şimdi yayında" data-en="Sleep Tapes is out now">Sleep Tapes şimdi yayında</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <h1 id="hero-title" class="reveal">
+          <span data-tr="Kaybolmaya değer" data-en="Worlds worth">Kaybolmaya değer</span><br>
+          <span class="grad" data-tr="dünyalar kuruyoruz." data-en="getting lost in.">dünyalar kuruyoruz.</span>
+        </h1>
+        <p class="hero-copy reveal" data-tr="RushDev Studios, İstanbul'un gece ışıklarından doğan bağımsız bir oyun stüdyosu. Atmosferi ağır, hikâyesi derin, kapattıktan sonra bile aklından çıkmayan oyunlar yapıyoruz — yayıncısız, kalıpsız, tamamen kendi kurallarımızla." data-en="RushDev Studios is an independent game studio born under Istanbul's night lights. We make games with heavy atmosphere and deep stories that stay with you long after you quit — no publisher, no templates, entirely on our own terms.">RushDev Studios, İstanbul'un gece ışıklarından doğan bağımsız bir oyun stüdyosu. Atmosferi ağır, hikâyesi derin, kapattıktan sonra bile aklından çıkmayan oyunlar yapıyoruz — yayıncısız, kalıpsız, tamamen kendi kurallarımızla.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="https://rushdevstudios.itch.io/sleep-tapes" target="_blank" rel="noreferrer">
+            <span data-tr="Sleep Tapes'i oyna" data-en="Play Sleep Tapes">Sleep Tapes'i oyna</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-ghost" href="#services">
+            <span data-tr="Hizmetlerimiz" data-en="Our services">Hizmetlerimiz</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <ul class="hero-meta reveal">
+          <li><strong>01</strong><span data-tr="Yayında oyun" data-en="Game out now">Yayında oyun</span></li>
+          <li><strong>Co-op</strong><span data-tr="Sıradaki proje" data-en="Next project">Sıradaki proje</span></li>
+          <li><strong>IST</strong><span data-tr="Bağımsız stüdyo" data-en="Independent studio">Bağımsız stüdyo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Studio -->
+    <section class="section" id="studio" aria-labelledby="studio-title">
+      <div class="wrap">
+        <p class="kicker reveal"><span>01</span><span data-tr="Stüdyo" data-en="Studio">Stüdyo</span></p>
+        <h2 id="studio-title" class="section-heading reveal">
+          <span data-tr="Küçük ekip." data-en="Small team.">Küçük ekip.</span><br>
+          <span class="grad" data-tr="Büyük dünyalar." data-en="Big worlds.">Büyük dünyalar.</span>
+        </h2>
+        <div class="studio-grid">
+          <div class="studio-text reveal">
+            <p data-tr="İstanbul'da, ekranların ışığında ve gecenin sessizliğinde fikir üretiyoruz. RushDev Studios, oyunlara sadece oynanacak bir şey olarak değil, içinde yaşanacak bir dünya olarak bakan küçük ve tutkulu bir ekip." data-en="We come up with ideas in Istanbul, in the glow of screens and the quiet of the night. RushDev Studios is a small, passionate team that sees games not just as something to play, but as worlds to live in.">İstanbul'da, ekranların ışığında ve gecenin sessizliğinde fikir üretiyoruz. RushDev Studios, oyunlara sadece oynanacak bir şey olarak değil, içinde yaşanacak bir dünya olarak bakan küçük ve tutkulu bir ekip.</p>
+            <p data-tr="Modelden koda, animasyondan sese kadar her parçayı kendimiz üretiyoruz. Bağımsız olmak bize risk alma özgürlüğü veriyor: tuhaf fikirleri deniyor, alışılmış kalıpları kırıyor ve oyuncuyu gerçekten bir şey hissettiren deneyimler kuruyoruz." data-en="From models to code, from animation to sound, we build every piece ourselves. Being independent gives us the freedom to take risks: we try strange ideas, break familiar patterns and build experiences that make players truly feel something.">Modelden koda, animasyondan sese kadar her parçayı kendimiz üretiyoruz. Bağımsız olmak bize risk alma özgürlüğü veriyor: tuhaf fikirleri deniyor, alışılmış kalıpları kırıyor ve oyuncuyu gerçekten bir şey hissettiren deneyimler kuruyoruz.</p>
+          </div>
+          <ul class="values">
+            <li class="value card reveal">
+              <span class="value-num">01</span>
+              <div><h3 data-tr="Atmosfer" data-en="Atmosphere">Atmosfer</h3><p data-tr="Işık, ses ve sessizlik. Her sahne bir his taşır." data-en="Light, sound and silence. Every scene carries a feeling.">Işık, ses ve sessizlik. Her sahne bir his taşır.</p></div>
+            </li>
+            <li class="value card reveal">
+              <span class="value-num">02</span>
+              <div><h3 data-tr="Hikâye" data-en="Story">Hikâye</h3><p data-tr="Kendi dünyalarımızı ve karakterlerimizi sıfırdan yazıyoruz." data-en="We write our own worlds and characters from scratch.">Kendi dünyalarımızı ve karakterlerimizi sıfırdan yazıyoruz.</p></div>
+            </li>
+            <li class="value card reveal">
+              <span class="value-num">03</span>
+              <div><h3 data-tr="Ayrıntı" data-en="Detail">Ayrıntı</h3><p data-tr="Oyuncunun fark ettiği her küçük şey önemli." data-en="Every small thing the player notices matters.">Oyuncunun fark ettiği her küçük şey önemli.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <p class="kicker reveal"><span>02</span><span data-tr="Hizmetler" data-en="Services">Hizmetler</span></p>
+        <div class="section-head">
+          <h2 id="services-title" class="section-heading reveal">
+            <span data-tr="Fikirden" data-en="From idea">Fikirden</span><br>
+            <span class="grad" data-tr="oynanabilir oyuna." data-en="to playable game.">oynanabilir oyuna.</span>
+          </h2>
+          <p class="section-intro reveal" data-tr="Kendi oyunlarımızda kullandığımız tüm üretim hattını senin projen için de çalıştırıyoruz. Tek bir parçaya mı ihtiyacın var, yoksa baştan sona bir oyuna mı? İkisi de olur." data-en="We run the same production pipeline we use for our own games for your project too. Need a single piece, or a whole game from start to finish? Both work.">Kendi oyunlarımızda kullandığımız tüm üretim hattını senin projen için de çalıştırıyoruz. Tek bir parçaya mı ihtiyacın var, yoksa baştan sona bir oyuna mı? İkisi de olur.</p>
+        </div>
+
+        <div class="services">
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="m3 7 9 5 9-5M12 12v10"/></svg></span>
+              <span class="service-num">01</span>
+            </div>
+            <h3 data-tr="3D Modelleme" data-en="3D Modeling">3D Modelleme</h3>
+            <p data-tr="Karakterler, ortamlar ve prop'lar. Oyuna hazır topoloji, temiz UV ve PBR dokularla optimize edilmiş modeller." data-en="Characters, environments and props. Game-ready topology, clean UVs and optimized models with PBR textures.">Karakterler, ortamlar ve prop'lar. Oyuna hazır topoloji, temiz UV ve PBR dokularla optimize edilmiş modeller.</p>
+            <ul class="chips"><li>Blender</li><li data-tr="Karakter" data-en="Character">Karakter</li><li data-tr="Ortam" data-en="Environment">Ortam</li><li>PBR</li></ul>
+          </article>
+
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5v6M12 13.5l-4 7M12 13.5l4 7M6 10l6-1 6 1"/></svg></span>
+              <span class="service-num">02</span>
+            </div>
+            <h3 data-tr="Animasyon" data-en="Animation">Animasyon</h3>
+            <p data-tr="Rig, yürüme-koşma döngüleri, ara sahneler ve kamera hareketleri. Karakterlerine ağırlık ve kişilik katan hareketler." data-en="Rigging, walk and run cycles, cutscenes and camera moves. Motion that gives your characters weight and personality.">Rig, yürüme-koşma döngüleri, ara sahneler ve kamera hareketleri. Karakterlerine ağırlık ve kişilik katan hareketler.</p>
+            <ul class="chips"><li>Rigging</li><li data-tr="Döngüler" data-en="Cycles">Döngüler</li><li data-tr="Ara sahne" data-en="Cutscene">Ara sahne</li></ul>
+          </article>
+
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span>
+              <span class="service-num">03</span>
+            </div>
+            <h3 data-tr="Oyun Programlama" data-en="Game Programming">Oyun Programlama</h3>
+            <p data-tr="Oynanış mekanikleri, yapay zekâ, arayüz ve kayıt sistemleri. Performanslı, temiz ve büyümeye hazır kod." data-en="Gameplay mechanics, AI, UI and save systems. Performant, clean code that's ready to grow.">Oynanış mekanikleri, yapay zekâ, arayüz ve kayıt sistemleri. Performanslı, temiz ve büyümeye hazır kod.</p>
+            <ul class="chips"><li>Unity</li><li>Unreal</li><li>C#</li><li>C++</li></ul>
+          </article>
+
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15.5 11.5h.01M17.5 13.5h.01"/></svg></span>
+              <span class="service-num">04</span>
+            </div>
+            <h3 data-tr="Oyun Tasarımı" data-en="Game Design">Oyun Tasarımı</h3>
+            <p data-tr="Fikir, döngü ve denge. Oyuncuyu ilk dakikadan yakalayan oynanış ve ilerleme sistemleri tasarlıyoruz." data-en="Concept, core loop and balance. We design gameplay and progression that grab players from the very first minute.">Fikir, döngü ve denge. Oyuncuyu ilk dakikadan yakalayan oynanış ve ilerleme sistemleri tasarlıyoruz.</p>
+            <ul class="chips"><li>GDD</li><li data-tr="Prototip" data-en="Prototype">Prototip</li><li data-tr="Denge" data-en="Balance">Denge</li></ul>
+          </article>
+
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V10l4-3 4 3v10M13 20v-6l4-3 2 1.5V20"/><path d="M8 13h2M8 16h2"/></svg></span>
+              <span class="service-num">05</span>
+            </div>
+            <h3 data-tr="Level &amp; Ortam Tasarımı" data-en="Level &amp; Environment Design">Level &amp; Ortam Tasarımı</h3>
+            <p data-tr="Işık, yerleşim ve çevresel anlatım. Oyuncuyu yönlendiren, keşfetmeye iten ve gerilimi taşıyan mekânlar." data-en="Lighting, layout and environmental storytelling. Spaces that guide players, invite exploration and carry tension.">Işık, yerleşim ve çevresel anlatım. Oyuncuyu yönlendiren, keşfetmeye iten ve gerilimi taşıyan mekânlar.</p>
+            <ul class="chips"><li data-tr="Işıklandırma" data-en="Lighting">Işıklandırma</li><li>Blockout</li><li data-tr="Atmosfer" data-en="Atmosphere">Atmosfer</li></ul>
+          </article>
+
+          <article class="service card reveal">
+            <div class="service-top">
+              <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6M13.5 15.5c1-.9 2.2-1.5 3.5-1.5 2.5 0 4.5 2.2 4.5 5"/></svg></span>
+              <span class="service-num">06</span>
+            </div>
+            <h3 data-tr="Multiplayer Sistemler" data-en="Multiplayer Systems">Multiplayer Sistemler</h3>
+            <p data-tr="Co-op ve çevrim içi oynanış, eşleştirme ve senkronizasyon. Arkadaşlarla oynandığında daha da iyi olan oyunlar." data-en="Co-op and online play, matchmaking and sync. Games that get even better when played with friends.">Co-op ve çevrim içi oynanış, eşleştirme ve senkronizasyon. Arkadaşlarla oynandığında daha da iyi olan oyunlar.</p>
+            <ul class="chips"><li>Co-op</li><li>Netcode</li><li data-tr="Eşleştirme" data-en="Matchmaking">Eşleştirme</li></ul>
+          </article>
+        </div>
+
+        <a class="cta-strip reveal" href="#contact">
+          <span data-tr="Aklında bir proje mi var? Konuşalım." data-en="Got a project in mind? Let's talk.">Aklında bir proje mi var? Konuşalım.</span>
+          <span class="cta-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Games -->
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <p class="kicker reveal"><span>03</span><span data-tr="Oyunlar" data-en="Games">Oyunlar</span></p>
+        <h2 id="games-title" class="section-heading reveal">
+          <span data-tr="Işıkları kapat." data-en="Lights off.">Işıkları kapat.</span><br>
+          <span class="grad" data-tr="Sesi aç." data-en="Sound up.">Sesi aç.</span>
+        </h2>
+        <div class="games">
+          <a class="game card reveal" href="https://rushdevstudios.itch.io/sleep-tapes" target="_blank" rel="noreferrer">
+            <div class="game-media">
+              <img src="assets/img/sleep-tapes.png" alt="Sleep Tapes kapak görseli: eski bir televizyon ekranında 'Are you still awake?' yazısı" width="315" height="250">
+              <span class="tag tag-live"><i></i><span data-tr="ÇIKTI" data-en="OUT NOW">ÇIKTI</span></span>
+            </div>
+            <div class="game-body">
+              <small data-tr="PSİKOLOJİK KORKU · 1996" data-en="PSYCHOLOGICAL HORROR · 1996">PSİKOLOJİK KORKU · 1996</small>
+              <h3>Sleep Tapes</h3>
+              <p data-tr="Gece yarısı, eski bir televizyon ve bir uyku kaseti. Ekrandaki kadın sana iyi uykular vaat ediyor. Ama bir soru var: hâlâ uyanık mısın?" data-en="Midnight, an old TV and a sleep tape. The woman on screen promises you better sleep. But there's one question: are you still awake?">Gece yarısı, eski bir televizyon ve bir uyku kaseti. Ekrandaki kadın sana iyi uykular vaat ediyor. Ama bir soru var: hâlâ uyanık mısın?</p>
+              <span class="game-link"><span data-tr="itch.io'da oyna" data-en="Play on itch.io">itch.io'da oyna</span> <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+
+          <div class="game card reveal">
+            <div class="game-media">
+              <img src="assets/img/coming-soon.png" alt="Coming Soon yazılı görsel" width="554" height="554" loading="lazy">
+              <span class="tag"><span data-tr="YAKINDA" data-en="COMING SOON">YAKINDA</span></span>
+            </div>
+            <div class="game-body">
+              <small data-tr="CO-OP MULTIPLAYER" data-en="CO-OP MULTIPLAYER">CO-OP MULTIPLAYER</small>
+              <h3 data-tr="Yeni oyun" data-en="New game">Yeni oyun</h3>
+              <p data-tr="Arkadaşlarınla birlikte oynayacağın co-op multiplayer bir oyun üzerinde çalışıyoruz. Detaylar şimdilik gizli — ilk duyan sen ol." data-en="We're working on a co-op multiplayer game to play with your friends. Details are under wraps for now — be the first to hear.">Arkadaşlarınla birlikte oynayacağın co-op multiplayer bir oyun üzerinde çalışıyoruz. Detaylar şimdilik gizli — ilk duyan sen ol.</p>
+              <a class="game-link" href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer"><span data-tr="Discord'da takip et" data-en="Follow on Discord">Discord'da takip et</span> <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="marquee-section" id="marquee" aria-label="RushDev Studios">
-      <div class="marquee-row marquee-row-one" aria-hidden="true"><div class="marquee-track"><span>RUSHDEV STUDIOS</span><i>✦</i><span class="outline-text" data-tr="KAYBOLMAYA DEĞER DÜNYALAR" data-en="WORLDS WORTH GETTING LOST IN">KAYBOLMAYA DEĞER DÜNYALAR</span><i>✦</i><span>COCO PLACE</span><i>✦</i><span>RUSHDEV STUDIOS</span><i>✦</i><span class="outline-text" data-tr="KAYBOLMAYA DEĞER DÜNYALAR" data-en="WORLDS WORTH GETTING LOST IN">KAYBOLMAYA DEĞER DÜNYALAR</span><i>✦</i><span>COCO PLACE</span><i>✦</i></div></div>
-      <div class="marquee-row marquee-row-two" aria-hidden="true"><div class="marquee-track"><span class="outline-text">INDEPENDENT · ISTANBUL</span><i>✦</i><span>LIGHTS DOWN</span><i>✦</i><span class="outline-text">SOUND UP</span><i>✦</i><span class="outline-text">INDEPENDENT · ISTANBUL</span><i>✦</i><span>LIGHTS DOWN</span><i>✦</i><span class="outline-text">SOUND UP</span><i>✦</i></div></div>
-    </section>
-
-    <section class="section games-section" id="games">
-      <div class="section-heading reveal">
-        <div><p class="kicker"><span>01</span> / <span data-tr="OYUNLAR" data-en="GAMES">OYUNLAR</span></p><h2 data-tr="Yeni dünyalara<br>adım at." data-en="Step into<br>new worlds.">Yeni dünyalara<br>adım at.</h2></div>
-        <p class="heading-note" data-tr="Her proje yeni bir his. Her dünya keşfedilmeyi bekliyor." data-en="Every project is a new feeling. Every world is waiting to be explored.">Her proje yeni bir his. Her dünya keşfedilmeyi bekliyor.</p>
+    <!-- Contact -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-glow" aria-hidden="true"></div>
+      <div class="wrap contact-inner">
+        <p class="kicker reveal"><span>04</span><span data-tr="İletişim" data-en="Contact">İletişim</span></p>
+        <h2 id="contact-title" class="contact-heading reveal">
+          <span data-tr="Birlikte bir şey" data-en="Let's build">Birlikte bir şey</span><br>
+          <span class="grad" data-tr="inşa edelim." data-en="something together.">inşa edelim.</span>
+        </h2>
+        <p class="section-intro reveal" data-tr="İş birliği, hizmet talebi, basın ya da sadece merhaba demek için — bize yaz." data-en="For collaborations, service requests, press or just to say hello — write to us.">İş birliği, hizmet talebi, basın ya da sadece merhaba demek için — bize yaz.</p>
+        <a class="email reveal" href="mailto:contact@rushdev.com">contact@rushdev.com <span aria-hidden="true">↗</span></a>
+        <ul class="links reveal">
+          <li><a href="https://rushdevstudios.itch.io/" target="_blank" rel="noreferrer">itch.io</a></li>
+          <li><a href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer">Discord</a></li>
+          <li><a href="https://www.youtube.com/@RushdevStudios" target="_blank" rel="noreferrer">YouTube</a></li>
+          <li><a href="https://x.com/RushDevStudios" target="_blank" rel="noreferrer">X</a></li>
+          <li><a href="https://www.instagram.com/rushdevstudios/" target="_blank" rel="noreferrer">Instagram</a></li>
+        </ul>
       </div>
-      <div class="games-grid">
-        <article class="game-card game-card-feature reveal tilt-card spotlight">
-          <a class="game-image" href="https://rushdevstudios.itch.io/" target="_blank" rel="noreferrer" aria-label="Coco Place oyun sayfasını aç">
-            <img src="assets/img/coco.jpg" alt="Coco Place oyunundan terk edilmiş karanlık bir iç mekân" fetchpriority="high">
-            <span class="image-shade"></span><span class="image-index">GAME / 001</span>
-            <span class="game-pill"><i></i><span data-tr="DEMO ERİŞİME KAPALI" data-en="DEMO UNAVAILABLE">DEMO ERİŞİME KAPALI</span></span>
-            <span class="image-arrow">↗</span>
-            <span class="game-image-title"><small data-tr="ATMOSFERİK GERİLİM" data-en="ATMOSPHERIC THRILLER">ATMOSFERİK GERİLİM</small><strong>Coco Place</strong></span>
-          </a>
-          <div class="game-info"><p data-tr="Terk edilmiş bir mekân, yarım kalmış bir hikâye ve karanlıkta saklanan cevaplar. Coco Place’in dünyasına adım at." data-en="An abandoned place, an unfinished story and answers hiding in the dark. Step into the world of Coco Place.">Terk edilmiş bir mekân, yarım kalmış bir hikâye ve karanlıkta saklanan cevaplar. Coco Place’in dünyasına adım at.</p><a class="round-link" href="https://rushdevstudios.itch.io/" target="_blank" rel="noreferrer" aria-label="Coco Place sayfası">↗</a></div>
-        </article>
-        <article class="game-card game-card-next reveal tilt-card spotlight">
-          <a class="game-image" href="https://www.youtube.com/@RushdevStudios" target="_blank" rel="noreferrer" aria-label="Yeni proje gelişmelerini takip et">
-            <img src="assets/img/korku.jpg" alt="RushDev Studios'un yeni korku projesinden bir konsept sahne" loading="lazy">
-            <span class="image-shade"></span><span class="image-index">GAME / 002</span><span class="game-pill game-pill-blue"><i></i><span data-tr="ÖN ÜRETİM" data-en="PRE-PRODUCTION">ÖN ÜRETİM</span></span>
-            <span class="image-arrow">↗</span>
-            <span class="game-image-title"><small data-tr="YENİ BİR DÜNYA YAKLAŞIYOR" data-en="A NEW WORLD IS COMING">YENİ BİR DÜNYA YAKLAŞIYOR</small><strong data-tr="Kod adı: gizli" data-en="Codename: classified">Kod adı: gizli</strong></span>
-          </a>
-          <div class="game-info"><p data-tr="Keşif, gerilim ve hayatta kalma üzerine kurulu yeni bir dünya üzerinde çalışıyoruz." data-en="We’re building a new world around exploration, tension and survival.">Keşif, gerilim ve hayatta kalma üzerine kurulu yeni bir dünya üzerinde çalışıyoruz.</p><a class="round-link" href="https://www.youtube.com/@RushdevStudios" target="_blank" rel="noreferrer" aria-label="YouTube kanalını aç">↗</a></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="trailer-section" id="trailers">
-      <div class="trailer-heading reveal">
-        <div><p class="kicker"><span>02</span> / <span data-tr="COCO PLACE FRAGMANLARI" data-en="COCO PLACE TRAILERS">COCO PLACE FRAGMANLARI</span></p><h2 data-tr="Işıkları kapat.<br><em>Sesi aç.</em>" data-en="Lights off.<br><em>Sound up.</em>">Işıkları kapat.<br><em>Sesi aç.</em></h2></div>
-        <p data-tr="Coco Place’in karanlık dünyasına iki farklı bakış. Fragmanı seç, sinemaya geç." data-en="Two looks into the dark world of Coco Place. Pick a trailer and step into the cinema.">Coco Place’in karanlık dünyasına iki farklı bakış. Fragmanı seç, sinemaya geç.</p>
-      </div>
-      <div class="trailer-showcase reveal">
-        <div class="trailer-screen" id="trailer-screen" data-video="1EEIcyKICyY">
-          <button class="video-cover" type="button" id="video-cover" aria-label="Coco Place ikinci fragmanını oynat">
-            <img id="trailer-poster" src="https://i.ytimg.com/vi/1EEIcyKICyY/maxresdefault.jpg" alt="Coco Place ikinci fragmanının video kapağı" loading="lazy">
-            <span class="video-vignette"></span><span class="play-button"><span></span></span>
-            <span class="video-caption"><small id="trailer-label">FRAGMAN 02 · YENİ · YAYINDA</small><strong id="trailer-title">İkinci fragman</strong></span>
-          </button>
-        </div>
-        <div class="trailer-picker" role="group" aria-label="Fragman seç">
-          <button class="trailer-option" type="button" data-trailer="N6ESr_y0V88" data-title-tr="İlk fragman" data-title-en="First trailer" data-label-tr="FRAGMAN 01 · İLK BAKIŞ" data-label-en="TRAILER 01 · FIRST LOOK" aria-pressed="false">
-            <span class="trailer-thumb"><img src="https://i.ytimg.com/vi/N6ESr_y0V88/mqdefault.jpg" alt="" loading="lazy"><i>01</i></span><span class="trailer-option-copy"><small data-tr="İLK BAKIŞ" data-en="FIRST LOOK">İLK BAKIŞ</small><strong data-tr="İlk fragman" data-en="First trailer">İlk fragman</strong></span><span class="option-arrow">↗</span>
-          </button>
-          <button class="trailer-option is-active" type="button" data-trailer="1EEIcyKICyY" data-title-tr="İkinci fragman" data-title-en="Second trailer" data-label-tr="FRAGMAN 02 · YENİ · YAYINDA" data-label-en="TRAILER 02 · NEW · OUT NOW" aria-pressed="true">
-            <span class="trailer-thumb"><img src="https://i.ytimg.com/vi/1EEIcyKICyY/mqdefault.jpg" alt="" loading="lazy"><i>02</i></span><span class="trailer-option-copy"><small data-tr="YENİ · YAYINDA" data-en="NEW · OUT NOW">YENİ · YAYINDA</small><strong data-tr="İkinci fragman" data-en="Second trailer">İkinci fragman</strong></span><span class="option-arrow">↗</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section class="studio-section" id="studio">
-      <div class="studio-heading reveal"><p class="kicker"><span>03</span> / <span data-tr="STÜDYO" data-en="THE STUDIO">STÜDYO</span></p><h2 data-tr="Az kişi.<br><em>Kendi dünyalarımız.</em>" data-en="Small team.<br><em>Worlds of our own.</em>">Az kişi.<br><em>Kendi dünyalarımız.</em></h2><p data-tr="RushDev Studios, İstanbul’dan bağımsız oyunlar geliştiren küçük ve tutkulu bir ekip. Kendi dünyalarımızı kuruyor, her ayrıntıyı oyuncuya hissettiren deneyimler tasarlıyoruz." data-en="RushDev Studios is a small, passionate team making independent games from Istanbul. We build our own worlds and craft experiences that make every detail felt.">RushDev Studios, İstanbul’dan bağımsız oyunlar geliştiren küçük ve tutkulu bir ekip. Kendi dünyalarımızı kuruyor, her ayrıntıyı oyuncuya hissettiren deneyimler tasarlıyoruz.</p></div>
-      <div class="studio-grid">
-        <div class="studio-art reveal tilt-card"><img src="assets/img/hero.jpg" alt="Coco Place dünyasından karanlık, neonlu bir gece sahnesi" loading="lazy"><span class="studio-art-shade"></span><div class="studio-signature"><div class="signature-ring"><img src="assets/img/logo.png" alt="" width="42" height="42"></div><div><strong>RUSHDEV STUDIOS</strong><small>INDEPENDENT · ISTANBUL</small></div></div><span class="studio-stamp">RD<small>GAME STUDIO</small></span></div>
-        <div class="studio-pillars">
-          <article class="pillar-card reveal spotlight"><div><small>01</small><h3 data-tr="Atmosfer" data-en="Atmosphere">Atmosfer</h3></div><p data-tr="Işık, ses ve sessizlik — her sahne bir his taşır." data-en="Light, sound and silence — every scene carries a feeling.">Işık, ses ve sessizlik — her sahne bir his taşır.</p></article>
-          <article class="pillar-card reveal spotlight"><div><small>02</small><h3 data-tr="Hikâye" data-en="Story">Hikâye</h3></div><p data-tr="Kendi dünyalarımızı sıfırdan kuruyoruz." data-en="We build our own worlds from the ground up.">Kendi dünyalarımızı sıfırdan kuruyoruz.</p></article>
-          <article class="pillar-card reveal spotlight"><div><small>03</small><h3 data-tr="Ayrıntı" data-en="Detail">Ayrıntı</h3></div><p data-tr="Oyuncunun hissettiği her küçük şey önemli." data-en="Every small thing the player feels matters.">Oyuncunun hissettiği her küçük şey önemli.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="updates-section" id="updates">
-      <div class="updates-heading reveal"><div><p class="kicker"><span>04</span> / <span data-tr="KANALLAR" data-en="CHANNELS">KANALLAR</span></p><h2 data-tr="Bir sonraki güncelleme<br><em>yolda.</em>" data-en="The next update<br><em>is on its way.</em>">Bir sonraki güncelleme<br><em>yolda.</em></h2></div><p data-tr="Oyunlardan, geliştirme sürecinden ve stüdyodan yeni haberleri sosyal kanallarımızda paylaşıyoruz." data-en="We share news from our games, development process and studio on our social channels.">Oyunlardan, geliştirme sürecinden ve stüdyodan yeni haberleri sosyal kanallarımızda paylaşıyoruz.</p></div>
-      <div class="channel-grid">
-        <a class="channel-card channel-youtube reveal spotlight" href="https://www.youtube.com/@RushdevStudios" target="_blank" rel="noreferrer"><span class="channel-number">01 / VIDEO</span><span class="channel-arrow">↗</span><span class="channel-main">YouTube</span><span class="channel-note" data-tr="Fragmanlar ve videolar" data-en="Trailers and videos">Fragmanlar ve videolar</span><span class="channel-handle">@RUSHDEVSTUDIOS</span></a>
-        <a class="channel-card reveal spotlight" href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer"><span class="channel-number">02 / COMMUNITY</span><span class="channel-arrow">↗</span><span class="channel-main">Discord</span><span class="channel-note" data-tr="Topluluğa katıl, sohbet et" data-en="Join the community">Topluluğa katıl, sohbet et</span><span class="channel-handle">RUSHDEV</span></a>
-        <a class="channel-card reveal spotlight" href="https://rushdevstudios.itch.io/" target="_blank" rel="noreferrer"><span class="channel-number">03 / GAMES</span><span class="channel-arrow">↗</span><span class="channel-main">itch.io</span><span class="channel-note" data-tr="Oyunlarımız" data-en="Our games">Oyunlarımız</span><span class="channel-handle">RUSHDEVSTUDIOS</span></a>
-        <a class="channel-card reveal spotlight" href="https://x.com/RushDevStudios" target="_blank" rel="noreferrer"><span class="channel-number">04 / UPDATES</span><span class="channel-arrow">↗</span><span class="channel-main">X</span><span class="channel-note" data-tr="Kısa haberler" data-en="Quick updates">Kısa haberler</span><span class="channel-handle">@RUSHDEVSTUDIOS</span></a>
-        <a class="channel-card reveal spotlight" href="https://www.instagram.com/rushdevstudios/" target="_blank" rel="noreferrer"><span class="channel-number">05 / STUDIO LIFE</span><span class="channel-arrow">↗</span><span class="channel-main">Instagram</span><span class="channel-note" data-tr="Kamera arkası" data-en="Behind the scenes">Kamera arkası</span><span class="channel-handle">@RUSHDEVSTUDIOS</span></a>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-orb" aria-hidden="true"></div><div class="contact-grid" aria-hidden="true"></div>
-      <div class="contact-inner reveal"><p class="kicker"><span>05</span> / <span data-tr="İLETİŞİM" data-en="GET IN TOUCH">İLETİŞİM</span></p><h2 data-tr="Birlikte bir şey<br><em>inşa edelim.</em>" data-en="Let’s build<br><em>something together.</em>">Birlikte bir şey<br><em>inşa edelim.</em></h2><p class="contact-copy" data-tr="İş birliği, basın ya da sadece merhaba demek için — bize ulaş." data-en="For collaborations, press, or just to say hello — get in touch.">İş birliği, basın ya da sadece merhaba demek için — bize ulaş.</p><div class="contact-actions"><a class="button button-primary magnetic" href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer"><span data-tr="Discord’dan bize yaz" data-en="Message us on Discord">Discord’dan bize yaz</span><span>↗</span></a><a class="button button-quiet" href="mailto:contact@rushdev.com">contact@rushdev.com <span>↗</span></a></div></div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-top"><div class="footer-brand-block"><a class="brand" href="#top"><img src="assets/img/logo.png" alt="" width="34" height="34"><span>RUSHDEV<span class="brand-dot">.</span></span></a><p data-tr="Bağımsız oyunlar. Kendi kurallarımızla." data-en="Independent games. Our own rules.">Bağımsız oyunlar. Kendi kurallarımızla.</p></div><nav class="footer-links" aria-label="Sosyal medya"><a href="https://x.com/RushDevStudios" target="_blank" rel="noreferrer">X ↗</a><a href="https://www.instagram.com/rushdevstudios/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.youtube.com/@RushdevStudios" target="_blank" rel="noreferrer">YouTube ↗</a><a href="https://discord.gg/9ktUgC3djh" target="_blank" rel="noreferrer">Discord ↗</a><a href="https://rushdevstudios.itch.io/" target="_blank" rel="noreferrer">itch.io ↗</a></nav></div>
-    <div class="footer-bottom"><span>© <span id="year"></span> RUSHDEV STUDIOS</span><span data-tr="İSTANBUL · TÜM HAKLARI SAKLIDIR" data-en="ISTANBUL · ALL RIGHTS RESERVED">İSTANBUL · TÜM HAKLARI SAKLIDIR</span></div><p class="footer-watermark" aria-hidden="true">RUSHDEV</p>
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><img src="assets/img/logo.png" alt="" width="24" height="24"><span>RushDev Studios</span></a>
+      <span>© <span id="year">2026</span> · <span data-tr="İstanbul" data-en="Istanbul">İstanbul</span></span>
+    </div>
   </footer>
   <script src="assets/js/main.js" defer></script>
 </body>

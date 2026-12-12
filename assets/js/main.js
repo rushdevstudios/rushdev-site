@@ -1,8 +1,5 @@
 (() => {
-  const root = document.documentElement;
   const header = document.querySelector('.site-header');
-  const menuButton = document.querySelector('.menu-toggle');
-  const mobileMenu = document.querySelector('.mobile-menu');
   const languageButtons = [...document.querySelectorAll('[data-language]')];
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let language = 'tr';
@@ -10,148 +7,54 @@
     language = localStorage.getItem('rushdev-language') === 'en' ? 'en' : 'tr';
   } catch (_) { /* Use Turkish if browser storage is unavailable. */ }
 
-  const activeTrailer = () => document.querySelector('.trailer-option.is-active');
-
-  const renderTrailerCover = () => {
-    const option = activeTrailer();
-    const stage = document.querySelector('#trailer-screen');
-    if (!option || !stage) return;
-
-    const id = option.dataset.trailer;
-    const title = option.dataset[`title${language === 'tr' ? 'Tr' : 'En'}`];
-    const label = option.dataset[`label${language === 'tr' ? 'Tr' : 'En'}`];
-    stage.dataset.video = id;
-    stage.replaceChildren();
-
-    const cover = document.createElement('button');
-    cover.type = 'button';
-    cover.className = 'video-cover';
-    cover.setAttribute('aria-label', `${language === 'tr' ? 'Oynat' : 'Play'}: ${title}`);
-    cover.innerHTML = `<img src="https://i.ytimg.com/vi/${id}/maxresdefault.jpg" alt="" loading="lazy"><span class="video-vignette"></span><span class="play-button"><span></span></span><span class="video-caption"><small></small><strong></strong></span>`;
-    cover.querySelector('.video-caption small').textContent = label;
-    cover.querySelector('.video-caption strong').textContent = title;
-    cover.addEventListener('click', () => {
-      const frame = document.createElement('iframe');
-      frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1`;
-      frame.title = `Coco Place — ${title}`;
-      frame.loading = 'lazy';
-      frame.referrerPolicy = 'strict-origin-when-cross-origin';
-      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-      frame.allowFullscreen = true;
-      stage.replaceChildren(frame);
-    }, { once: true });
-    stage.append(cover);
-  };
-
   const setLanguage = (nextLanguage) => {
     language = nextLanguage;
-    root.lang = language;
+    document.documentElement.lang = language;
     document.querySelectorAll('[data-tr][data-en]').forEach((element) => {
-      element.innerHTML = element.dataset[language];
+      element.textContent = element.dataset[language];
     });
     languageButtons.forEach((button) => {
       button.setAttribute('aria-pressed', String(button.dataset.language === language));
     });
-    if (menuButton) menuButton.setAttribute('aria-label', language === 'tr' ? 'Menüyü aç' : 'Open menu');
     try { localStorage.setItem('rushdev-language', language); } catch (_) { /* Keep language for this visit if storage is unavailable. */ }
-    renderTrailerCover();
   };
 
   languageButtons.forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.language)));
   setLanguage(language);
 
-  const closeMenu = () => {
-    if (!menuButton || !mobileMenu) return;
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', language === 'tr' ? 'Menüyü aç' : 'Open menu');
-    mobileMenu.classList.remove('is-open');
-    mobileMenu.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('menu-open');
-  };
+  // Header gets a solid background once the page scrolls.
+  const onScroll = () => header?.classList.toggle('scrolled', window.scrollY > 20);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 
-  menuButton?.addEventListener('click', () => {
-    const opening = menuButton.getAttribute('aria-expanded') !== 'true';
-    menuButton.setAttribute('aria-expanded', String(opening));
-    menuButton.setAttribute('aria-label', opening
-      ? (language === 'tr' ? 'Menüyü kapat' : 'Close menu')
-      : (language === 'tr' ? 'Menüyü aç' : 'Open menu'));
-    mobileMenu.classList.toggle('is-open', opening);
-    mobileMenu.setAttribute('aria-hidden', String(!opening));
-    document.body.classList.toggle('menu-open', opening);
+  // Fade elements in as they enter the viewport; stagger siblings in the same grid.
+  const revealItems = [...document.querySelectorAll('.reveal')];
+  revealItems.forEach((item) => {
+    const siblings = [...item.parentElement.children].filter((el) => el.classList.contains('reveal'));
+    const index = siblings.indexOf(item);
+    if (item.classList.contains('card')) item.style.setProperty('--delay', `${Math.min(index, 5) * 0.07}s`);
   });
-  mobileMenu?.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenu(); });
-
-  let previousY = window.scrollY;
-  let scrollQueued = false;
-  const updateOnScroll = () => {
-    const y = window.scrollY;
-    header?.classList.toggle('scrolled', y > 24);
-    if (y < 100 || y < previousY - 4 || mobileMenu?.classList.contains('is-open')) {
-      header?.classList.remove('header-hidden');
-    } else if (y > previousY + 5 && y > 180) {
-      header?.classList.add('header-hidden');
-    }
-    previousY = y;
-
-    scrollQueued = false;
-  };
-  window.addEventListener('scroll', () => {
-    if (!scrollQueued) {
-      scrollQueued = true;
-      requestAnimationFrame(updateOnScroll);
-    }
-  }, { passive: true });
-  updateOnScroll();
-
-  document.querySelectorAll('.trailer-option').forEach((option) => {
-    option.addEventListener('click', () => {
-      document.querySelectorAll('.trailer-option').forEach((item) => {
-        const selected = item === option;
-        item.classList.toggle('is-active', selected);
-        item.setAttribute('aria-pressed', String(selected));
-      });
-      renderTrailerCover();
-    });
-  });
-
-  const revealItems = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduceMotion) {
-    const observer = new IntersectionObserver((entries, currentObserver) => {
+    const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
-          currentObserver.unobserve(entry.target);
+          observer.unobserve(entry.target);
         }
       });
-    }, { threshold: .12 });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
     revealItems.forEach((item) => observer.observe(item));
   } else {
     revealItems.forEach((item) => item.classList.add('is-visible'));
   }
 
-  if (!reduceMotion && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.tilt-card').forEach((card) => {
+  // Card spotlight that follows the cursor.
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.querySelectorAll('.card').forEach((card) => {
       card.addEventListener('pointermove', (event) => {
         const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - .5;
-        const y = (event.clientY - rect.top) / rect.height - .5;
-        card.style.setProperty('--tilt-x', `${x * 3.2}deg`);
-        card.style.setProperty('--tilt-y', `${y * -3.2}deg`);
-        card.classList.add('is-tilting');
-      });
-      card.addEventListener('pointerleave', () => card.classList.remove('is-tilting'));
-    });
-
-    document.querySelectorAll('.magnetic').forEach((item) => {
-      item.addEventListener('pointermove', (event) => {
-        const rect = item.getBoundingClientRect();
-        item.style.setProperty('--mag-x', `${(event.clientX - rect.left - rect.width / 2) * .08}px`);
-        item.style.setProperty('--mag-y', `${(event.clientY - rect.top - rect.height / 2) * .08}px`);
-      });
-      item.addEventListener('pointerleave', () => {
-        item.style.setProperty('--mag-x', '0px');
-        item.style.setProperty('--mag-y', '0px');
+        card.style.setProperty('--mx', `${event.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${event.clientY - rect.top}px`);
       });
     });
   }
